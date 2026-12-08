@@ -1,0 +1,16 @@
+{
+  "trading_date": "2026-12-07",
+  "updated_at_beijing": "2026-12-08T12:22:40+08:00",
+  "source_url": "https://www.tdx.com.cn/products/data/data/g4day/20261207.zip",
+  "retrieved_from": "https://www.tdx.com.cn/products/data/data/g4day/20261207.zip",
+  "stock_count": 2317,
+  "advance_count": 729,
+  "decline_count": 1520,
+  "unchanged_count": 68,
+  "advance_volume_shares": 19465259791,
+  "decline_volume_shares": 23924855560,
+  "priced_records_in_sh_package": 27858,
+  "advance_decline_count_ratio": 0.47960526,
+  "advance_decline_volume_ratio": 0.81359989,
+  "trin": 0.58948541
+}
